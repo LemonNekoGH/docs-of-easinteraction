@@ -1,4 +1,8 @@
 # Docs of Easinteraction
+
+> [!WARNING]
+> This project has been archived. Try [onflow/cadence-codegen](https://github.com/onflow/cadence-codegen) or [onflow/fcl-js](https://github.com/onflow/fcl-js) instead!
+
 This is document repository of [easinteraction-for-cadence](https://github.com/LemonNekoGH/easinteraction-for-cadence)
 ## Contributing
 1. Fork and clone the repo
